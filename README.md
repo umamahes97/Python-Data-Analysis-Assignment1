@@ -146,6 +146,62 @@
 
 <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/b7d0402e-8cef-4950-a3d5-4071fce494b8" />
 
+### Pandas DataFrame: 
+#### Creating Pandas DataFrame: 
+#### Create a Pandas DataFrame named transactions with the following data: 
+* TransactionID: 101, 102, 103, 104, 105, 106, 107, 108, 109, 110
+* ProductCategory: 'Electronics', 'Clothing', 'Electronics', 'Furniture', 'Clothing', 'Electronics', 'Furniture', 'Clothing', 'Furniture', 'Electronics'
+* Region: 'North', 'South', 'North', 'East', 'West', 'North', 'East', 'West', 'South', 'North'
+* Amount: 200, 150, 300, 450, 200, 250, 300, 180, 350, 400
+
+<img width="940" height="651" alt="image" src="https://github.com/user-attachments/assets/0c63b0b9-5cec-4168-82a8-827a919cee32" />
+
+### 2. Data Exploration: 
+#### Display the transactions DataFrame and its basic information, including head, tail, shape, column names, and data types.
+<img width="940" height="573" alt="image" src="https://github.com/user-attachments/assets/8cff2ead-4b1b-4aeb-bf64-ba7bb5783c9b" />
+
+
+#### Display only the 'ProductCategory' and 'Amount' columns.  
+<img width="940" height="626" alt="image" src="https://github.com/user-attachments/assets/294620c1-f464-43c0-a0eb-0576fca201ae" />
+
+#### Retrieve the last 3 columns of the DataFrame using iloc or loc. 
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/c3987d69-75b9-4d2a-9362-22e30eeda67c" />
+
+
+
+#### Filter rows where the 'Region' is 'North' and 'Amount' is greater than 200. 
+#### Find the value counts for the 'ProductCategory' column. 
+#### Find the unique values in the 'Region' column. 
+
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/fbe60544-88a4-400f-b729-924cf216cb8b" />
+
+
+#### Group by 'Region' and find the mean amount for each region.
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/7d29051e-4718-44b6-a0f6-cf14ee8416ef" />
+
+### 3. Manipulating the DataFrame: 
+#### Modify the 'Amount' for the transaction with TransactionID 102 to 165. 
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/def89d3b-e32e-4e52-94ce-95489791d21b" />
+
+
+#### Add a new column 'Discount' by calculating 10% of the 'Amount'. 
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/fd09dadd-0f3e-4f59-90f7-6199ecb6b9e8" />
+
+
+
+#### Remove the row with TransactionID 109. 
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/0a8cb86b-a8d8-4bd4-8f8d-79d4032e073e" />
+
+
+
+#### Delete the 'Discount' column from the DataFrame.
+<img width="940" height="581" alt="image" src="https://github.com/user-attachments/assets/29806f52-bf50-4d9f-809b-8bc3496a2626" />
+
+### Conclusion:
+  This project provides hands-on experience with NumPy and Pandas, the two most widely used Python libraries for data analysis. It demonstrates essential techniques such as data manipulation, filtering, aggregation, and statistical analysis.
+
+
+
 
 
 
